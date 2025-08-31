@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="m-0 p-0">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 w-full bg-white shadow-md flex items-center justify-between px-8 py-4">
+
+    <!-- Logo -->
+    <div class="flex items-center">
+      <img class="w-20" src="./images/logo_with_text.png" alt="Logo">
+      <!-- <h1
+        class="font-semibold text-lg font-serif text-black  px-4 py-2 inline-block">
+        Skc Cafe  
+      </h1> -->
+
+    </div>
+
+
+    <!-- Menu -->
+    <ul class="flex space-x-8 mr-10">
+      
+
+      <li class="font-medium text-lg font-serif"><a href="#">Home</a></li>
+      <li class="font-medium text-lg font-serif"><a href="#">About</a></li>
+      <li class="font-medium text-lg font-serif"><a href="#">Contact</a></li>
+      <li class="font-medium text-lg font-serif"><a href="#">Items</a></li>
+    </ul>
+
+    <!-- Cart -->
+    <div>
+      <i class="fa-solid fa-cart-shopping text-2xl"></i>
+    </div>
+  </nav>
+
+
+  <div class="h-screen bg-[url('./images/hamburger.jpg')] bg-cover bg-center">
+    <div class="h-full w-full flex items-center justify-center bg-black/50">
+      <!-- <p class="text-lg font-bold text-xl text-black mt-120" >Le Catering</p> -->
+      <h1 class="text-lg font-bold text-xl text-white  border border-white rounded-lg px-6 py-5">Welcome to Skc Cafe &
+        Catering
+      </h1>
+    </div>
+  </div>
+  <br><br>
+  <div class="flex items-start gap-8 px-10 py-8">
+    <!-- Left Side Image -->
+    <div class="w-1/2">
+      <img class="w-100 rounded-lg shadow-md" src="./images/tablesetting1.jpg" alt="Table Setting">
+    </div>
+
+    <!-- Right Side Text -->
+    <div class="w-1/2">
+      <h1 class="font-semibold text-4xl mb-4">About Catering</h1>
+      <p class="mb-4 text-lg font-serif">Tradition since 1889</p>
+      <p class="mb-4">
+        The Catering was founded in blabla by Mr. Smith in lorem ipsum dolor sit amet, consectetur
+        adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+      </p>
+      <p>
+        Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum
+        consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+      </p>
+    </div>
+  </div>
+
+ <div class="flex items-start gap-10 px-10 py-8">
+  
+  <!-- Left Side Menu -->
+  <div class="w-1/2">
+    <h1 class="font-semibold text-4xl mb-6">Our Menu</h1>
+
+    <div class="mb-6">
+      <h3 class="text-lg font-serif font-semibold">Bread Basket</h3>
+      <p>Assortment of fresh baked fruit breads and muffins 5.50</p>
+    </div>
+
+    <div class="mb-6">
+      <h3 class="text-lg font-serif font-semibold">Honey Almond Granola with Fruits</h3>
+      <p>Assortment of fresh baked fruit breads and muffins 5.50</p>
+    </div>
+
+    <div class="mb-6">
+      <h3 class="text-lg font-serif font-semibold">Belgian Waffle</h3>
+      <p>Assortment of fresh baked fruit breads and muffins 5.50</p>
+    </div>
+
+    <div class="mb-6">
+      <h3 class="text-lg font-serif font-semibold">Scrambled eggs</h3>
+      <p>Assortment of fresh baked fruit breads and muffins 5.50</p>
+    </div>
+
+    <div>
+      <h3 class="text-lg font-serif font-semibold">Blueberry Pancakes</h3>
+      <p>Assortment of fresh baked fruit breads and muffins 5.50</p>
+    </div>
+  </div>
+
+  <!-- Right Side Image -->
+  <div class="w-1/2">
+    <img class="w-100 h-130 rounded-lg shadow-md" src="./images/tablesetting2.jpg" alt="Menu Image">
+  </div>
+
+</div>
+<!-- Contact Section -->
+<div class="px-10 py-16 ">
+  <h1 class="text-4xl font-semibold mb-6">Contact</h1>
+  <p class="mb-8 text-gray-700">We offer full-service catering for any event, large or small. 
+    We understand your needs and we will cater the food to satisfy the biggerst criteria of them all, both look and taste.</p>
+
+  <form class="space-y-6 max-w-2xl">
+    <!-- Name -->
+    <div>
+      <label class="block text-lg font-medium mb-2">Name</label>
+      <input type="text" placeholder="Your name" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-black outline-none">
+    </div>
+
+    <!-- How many people -->
+    <div>
+      <label class="block text-lg font-medium mb-2">How many people</label>
+      <input type="number" placeholder="Number of guests" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-black outline-none">
+    </div>
+
+    <!-- Date -->
+    <div>
+      <label class="block text-lg font-medium mb-2">Date</label>
+      <input type="date" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-black outline-none">
+    </div>
+
+    <!-- Message -->
+    <div>
+      <label class="block text-lg font-medium mb-2">Message / Special requirements</label>
+      <textarea rows="4" placeholder="Write your message here..." class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-black outline-none"></textarea>
+    </div>
+
+    <!-- Button -->
+    <button type="submit" class="bg-black text-white px-6 py-3 rounded-lg hover:bg-gray-800 transition">
+      Send Message
+    </button>
+  </form>
+</div>
+<!-- Footer -->
+<footer class="bg-black text-white py-8 mt-10">
+  <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between">
+    
+    <!-- Left Side Branding -->
+    <h2 class="text-lg font-semibold font-serif mb-4 md:mb-0">
+      Skc Cafe & Catering © 2025
+    </h2>
+
+    <!-- Social Media Links -->
+    <div class="flex space-x-6 text-2xl">
+      <a href="https://wa.me/your-number" target="_blank" class="hover:text-green-400">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+      <a href="https://instagram.com/yourusername" target="_blank" class="hover:text-pink-400">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://twitter.com/yourusername" target="_blank" class="hover:text-blue-400">
+        <i class="fab fa-twitter"></i>
+      </a>
+      <a href="https://facebook.com/yourusername" target="_blank" class="hover:text-blue-600">
+        <i class="fab fa-facebook"></i>
+      </a>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+</body>
+
+</html>
